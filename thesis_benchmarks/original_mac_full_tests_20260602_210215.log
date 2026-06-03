@@ -1,0 +1,78 @@
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from MAC
+[ RUN      ] MAC.full_circuit_test_128
+[INFO][+  651.163 ms] Compiled circuit: mac verify p256
+[INFO][+    2.241 ms]  depth: 22 wires: 176226 in: 1924 out:90 use:132784 ovh:43442 t:383840 cse:4670 notn:280208
+[INFO][+   25.046 ms] Compile done
+[INFO][+    1.951 ms] Fill done
+[INFO][+  154.650 ms] Prover done
+[INFO][+  106.028 ms] Verify done
+[INFO][+    0.264 ms] Fill done
+[INFO][+  154.456 ms] Prover done
+[INFO][+   74.958 ms] Verify done
+[INFO][+    0.115 ms] Fill done
+[INFO][+  126.048 ms] Prover done
+[INFO][+   61.527 ms] Verify done
+[INFO][+    0.119 ms] Fill done
+[INFO][+  121.782 ms] Prover done
+[INFO][+   54.515 ms] Verify done
+[INFO][+    0.095 ms] Fill done
+[INFO][+  131.130 ms] Prover done
+[INFO][+   54.037 ms] Verify done
+[INFO][+    0.125 ms] Fill done
+[INFO][+  136.884 ms] Prover done
+[INFO][+   65.724 ms] Verify done
+[INFO][+    0.140 ms] Fill done
+[INFO][+  128.570 ms] Prover done
+[INFO][+   61.355 ms] Verify done
+[INFO][+    0.115 ms] Fill done
+[INFO][+  131.776 ms] Prover done
+[INFO][+   77.781 ms] Verify done
+[INFO][+    0.162 ms] Fill done
+[INFO][+  150.313 ms] Prover done
+[INFO][+   68.731 ms] Verify done
+[INFO][+    0.120 ms] Fill done
+[INFO][+  163.637 ms] Prover done
+[INFO][+   68.911 ms] Verify done
+[       OK ] MAC.full_circuit_test_128 (2774 ms)
+[ RUN      ] MAC.full_circuit_GF2_128
+[INFO][+    1.130 ms] Compiled circuit: mac_gf2_128 verify
+[INFO][+    0.026 ms]  depth: 3 wires: 783 in: 262 out:2 use:780 ovh:3 t:1035 cse:1 notn:1026
+[INFO][+    0.043 ms] Compile done
+[INFO][+    0.041 ms] Fill done
+[INFO][+    0.106 ms] Prover done
+[INFO][+    0.114 ms] Verify done
+[INFO][+    0.032 ms] Fill done
+[INFO][+    0.162 ms] Prover done
+[INFO][+    0.099 ms] Verify done
+[INFO][+    0.025 ms] Fill done
+[INFO][+    0.126 ms] Prover done
+[INFO][+    0.079 ms] Verify done
+[INFO][+    0.007 ms] Fill done
+[INFO][+    0.129 ms] Prover done
+[INFO][+    0.109 ms] Verify done
+[INFO][+    0.029 ms] Fill done
+[INFO][+    0.129 ms] Prover done
+[INFO][+    0.110 ms] Verify done
+[INFO][+    0.030 ms] Fill done
+[INFO][+    0.148 ms] Prover done
+[INFO][+    0.132 ms] Verify done
+[INFO][+    0.029 ms] Fill done
+[INFO][+    0.133 ms] Prover done
+[INFO][+    0.135 ms] Verify done
+[INFO][+    0.032 ms] Fill done
+[INFO][+    0.130 ms] Prover done
+[INFO][+    0.125 ms] Verify done
+[INFO][+    0.034 ms] Fill done
+[INFO][+    0.134 ms] Prover done
+[INFO][+    0.118 ms] Verify done
+[INFO][+    0.036 ms] Fill done
+[INFO][+    0.132 ms] Prover done
+[INFO][+    0.385 ms] Verify done
+[       OK ] MAC.full_circuit_GF2_128 (4 ms)
+[----------] 2 tests from MAC (2778 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (2778 ms total)
+[  PASSED  ] 2 tests.

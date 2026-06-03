@@ -1,0 +1,28 @@
+Note: Google Test filter = mdoc.mdoc_signature_test
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from mdoc
+[ RUN      ] mdoc.mdoc_signature_test
+[INFO][+ 1061.177 ms] Compiled circuit: mdoc signature
+[INFO][+    0.114 ms]  depth: 22 wires: 223876 in: 3739 out:90 use:166479 ovh:57397 t:481833 cse:26852 notn:353423
+[INFO][+    0.002 ms] Compile done
+[INFO][+   33.187 ms] Witness done
+[INFO][+    0.144 ms] Fill done
+[INFO][+    0.110 ms] ZK Commit start
+[INFO][+   67.740 ms] ZK Commitment done
+[INFO][+  169.166 ms] ZK sumcheck done
+[INFO][+    3.576 ms] ZK constraints done
+[INFO][+   10.213 ms] Prover Done: flag
+[INFO][+    0.069 ms] ZK Prover done
+[INFO][+    0.240 ms] com:32, sc:36032, com_proof:162668 [910 el, 2508 el, 493 d in 19 rows]: 198732b
+[INFO][+    0.033 ms] zkp len: 198732 bytes
+[INFO][+    0.232 ms] verifier: recv commit
+[INFO][+    0.028 ms] verifier: verify
+[INFO][+  192.221 ms] verify done: ok
+[INFO][+    0.058 ms] ZK Verify done
+[       OK ] mdoc.mdoc_signature_test (1538 ms)
+[----------] 1 test from mdoc (1538 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1538 ms total)
+[  PASSED  ] 1 test.

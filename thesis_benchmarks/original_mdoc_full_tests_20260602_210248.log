@@ -1,0 +1,84 @@
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from mdoc
+[ RUN      ] mdoc.mdoc_signature_test
+[INFO][+ 1304.673 ms] Compiled circuit: mdoc signature
+[INFO][+    0.093 ms]  depth: 22 wires: 223876 in: 3739 out:90 use:166479 ovh:57397 t:481833 cse:26852 notn:353423
+[INFO][+    0.005 ms] Compile done
+[INFO][+   49.888 ms] Witness done
+[INFO][+    0.261 ms] Fill done
+[INFO][+    0.251 ms] ZK Commit start
+[INFO][+   84.557 ms] ZK Commitment done
+[INFO][+  214.892 ms] ZK sumcheck done
+[INFO][+    3.184 ms] ZK constraints done
+[INFO][+    7.753 ms] Prover Done: flag
+[INFO][+    0.093 ms] ZK Prover done
+[INFO][+    0.268 ms] com:32, sc:36032, com_proof:163180 [910 el, 2508 el, 509 d in 19 rows]: 199244b
+[INFO][+    0.031 ms] zkp len: 199244 bytes
+[INFO][+    0.221 ms] verifier: recv commit
+[INFO][+    0.026 ms] verifier: verify
+[INFO][+  165.451 ms] verify done: ok
+[INFO][+    0.080 ms] ZK Verify done
+[       OK ] mdoc.mdoc_signature_test (1831 ms)
+[ RUN      ] mdoc.mdoc_issuer_list_valid
+[       OK ] mdoc.mdoc_issuer_list_valid (0 ms)
+[ RUN      ] mdoc.mdoc_signature_test_with_issuer_list
+[INFO][+  905.283 ms] Compiled circuit: mdoc signature_with_issuer
+[INFO][+    0.040 ms]  depth: 22 wires: 224204 in: 3839 out:90 use:166779 ovh:57425 t:482161 cse:26852 notn:353525
+[INFO][+    0.002 ms] Compile done
+[INFO][+   19.715 ms] Witness created
+[INFO][+    0.109 ms] Fill done
+[INFO][+    0.213 ms] ZK Commit start
+[INFO][+   70.627 ms] ZK Commitment done
+[INFO][+  165.665 ms] ZK sumcheck done
+[INFO][+    1.369 ms] ZK constraints done
+[INFO][+   10.144 ms] Prover Done: flag
+[INFO][+    0.075 ms] ZK Prover done
+[INFO][+    0.205 ms] com:32, sc:36032, com_proof:162476 [910 el, 2508 el, 487 d in 19 rows]: 198540b
+[INFO][+    0.002 ms] zkp len: 198540 bytes
+[INFO][+    0.166 ms] verifier: recv commit
+[INFO][+    0.023 ms] verifier: verify
+[INFO][+  147.508 ms] verify done: ok
+[INFO][+    0.055 ms] ZK Verify done
+[       OK ] mdoc.mdoc_signature_test_with_issuer_list (1320 ms)
+[ RUN      ] mdoc.mdoc_hash_test_fp128
+[INFO][+29662.643 ms] Compiled circuit: mdoc hash and parse
+[INFO][+    0.046 ms]  depth: 22 wires: 3683943 in: 85105 out:1 use:3149500 ovh:534443 t:11718282 cse:5512586 notn:10098101
+[INFO][+    0.002 ms] Compile done
+[INFO][+  755.315 ms] Witness done
+[INFO][+    2.171 ms] Fill done
+[INFO][+    0.322 ms] ZK Commit start
+[INFO][+  251.665 ms] ZK Commitment done
+[INFO][+ 1616.009 ms] ZK sumcheck done
+[INFO][+    5.880 ms] ZK constraints done
+[INFO][+   52.039 ms] Prover Done: flag
+[INFO][+    0.079 ms] ZK Prover done
+[INFO][+    0.343 ms] com:32, sc:16608, com_proof:267276 [3640 el, 7524 el, 753 d in 57 rows]: 283916b
+[INFO][+    0.071 ms] zkp len: 283916 bytes
+[INFO][+    0.452 ms] verifier: recv commit
+[INFO][+    0.037 ms] verifier: verify
+[INFO][+  974.640 ms] verify done: ok
+[       OK ] mdoc.mdoc_hash_test_fp128 (33321 ms)
+[ RUN      ] mdoc.mdoc_hash_test_fp128_2
+[INFO][+25466.238 ms] Compiled circuit: mdoc hash and parse
+[INFO][+    2.068 ms]  depth: 22 wires: 3887568 in: 90009 out:2 use:3318780 ovh:568788 t:12343378 cse:5778560 notn:10731499
+[INFO][+    0.010 ms] Compile done
+[INFO][+ 1132.414 ms] Witness done
+[INFO][+    4.719 ms] Fill done
+[INFO][+    0.666 ms] ZK Commit start
+[INFO][+  306.671 ms] ZK Commitment done
+[INFO][+ 2064.999 ms] ZK sumcheck done
+[INFO][+    3.914 ms] ZK constraints done
+[INFO][+   41.427 ms] Prover Done: flag
+[INFO][+    0.173 ms] ZK Prover done
+[INFO][+    0.386 ms] com:32, sc:17504, com_proof:271852 [3640 el, 7788 el, 764 d in 59 rows]: 289388b
+[INFO][+    0.036 ms] zkp len: 289388 bytes
+[INFO][+    0.323 ms] verifier: recv commit
+[INFO][+    0.029 ms] verifier: verify
+[INFO][+ 1373.173 ms] verify done: ok
+[       OK ] mdoc.mdoc_hash_test_fp128_2 (30397 ms)
+[----------] 5 tests from mdoc (66872 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (66872 ms total)
+[  PASSED  ] 5 tests.

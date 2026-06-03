@@ -96,3 +96,6 @@ add_subdirectory(circuits/tests/pq/ml_dsa)
 # experimental mdoc stuff, not used in production
 add_subdirectory(circuits/tests/mdoc)
 
+# thesis circuits:
+add_subdirectory(device_binding)
+

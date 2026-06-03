@@ -1,0 +1,266 @@
+[==========] Running 33 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 33 tests from p256_device_binding
+[ RUN      ] p256_device_binding.p256_scalar_mul_256_by_5
+[       OK ] p256_device_binding.p256_scalar_mul_256_by_5 (0 ms)
+[ RUN      ] p256_device_binding.p256_scalar_mul_128_by_5
+[       OK ] p256_device_binding.p256_scalar_mul_128_by_5 (0 ms)
+[ RUN      ] p256_device_binding.p256_scalar_mul_256_fixed_alternating
+[       OK ] p256_device_binding.p256_scalar_mul_256_fixed_alternating (0 ms)
+[ RUN      ] p256_device_binding.p256_scalar_mul_128_fixed_alternating
+[       OK ] p256_device_binding.p256_scalar_mul_128_fixed_alternating (0 ms)
+[ RUN      ] p256_device_binding.ignore_dummy
+[INFO][+   72.131 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.117 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   21.435 ms] Prover done
+[INFO][+    9.404 ms] Verify done
+[       OK ] p256_device_binding.ignore_dummy (101 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_256_by_scalar
+[INFO][+   65.060 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.163 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   18.664 ms] Prover done
+[INFO][+    8.705 ms] Verify done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_256_by_scalar (92 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_128_by_scalar
+[INFO][+   27.251 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.070 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+    8.975 ms] 128-bit scalar-mul prover done
+[INFO][+    3.420 ms] 128-bit scalar-mul verifier done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_128_by_scalar (39 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_256_fixed_alternating
+[INFO][+   21.651 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.070 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+    9.865 ms] 256-bit fixed-scalar prover done
+[INFO][+    2.682 ms] 256-bit fixed-scalar verifier done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_256_fixed_alternating (34 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_128_fixed_alternating
+[INFO][+    5.841 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.047 ms]  depth: 4 wires: 2437 in: 386 out:2 use:2052 ovh:385 t:3583 cse:1 notn:3840
+[INFO][+    1.981 ms] 128-bit fixed-scalar prover done
+[INFO][+    0.787 ms] 128-bit fixed-scalar verifier done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_128_fixed_alternating (8 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_256_fixed_all_ones
+[INFO][+   24.544 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar all-ones circuit
+[INFO][+    0.062 ms]  depth: 6 wires: 10233 in: 770 out:2 use:7928 ovh:2305 t:19164 cse:766 notn:15582
+[INFO][+    7.094 ms] 256-bit fixed-scalar all-ones prover done
+[INFO][+    2.527 ms] 256-bit fixed-scalar all-ones verifier done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_256_fixed_all_ones (34 ms)
+[ RUN      ] p256_device_binding.prover_verifier_p256_scalar_mul_128_fixed_all_ones
+[INFO][+   11.232 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.055 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+    3.039 ms] 128-bit fixed-scalar all-ones prover done
+[INFO][+    2.004 ms] 128-bit fixed-scalar all-ones verifier done
+[       OK ] p256_device_binding.prover_verifier_p256_scalar_mul_128_fixed_all_ones (16 ms)
+[ RUN      ] p256_device_binding.direct_device_binding_mock_values
+[       OK ] p256_device_binding.direct_device_binding_mock_values (0 ms)
+[ RUN      ] p256_device_binding.cschnorr_fixed_c_128_relation
+[       OK ] p256_device_binding.cschnorr_fixed_c_128_relation (0 ms)
+[ RUN      ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_T
+[       OK ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_T (0 ms)
+[ RUN      ] p256_device_binding.prover_verifier_cschnorr_fixed_c_128
+[INFO][+    4.671 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.032 ms]  depth: 6 wires: 2475 in: 388 out:2 use:2077 ovh:398 t:3651 cse:8 notn:3879
+[INFO][+    1.962 ms] CSchnorr fixed-c 128 prover done
+[INFO][+    0.753 ms] CSchnorr fixed-c 128 verifier done
+[       OK ] p256_device_binding.prover_verifier_cschnorr_fixed_c_128 (5 ms)
+[ RUN      ] p256_device_binding.direct_device_binding_rejects_wrong_h
+[       OK ] p256_device_binding.direct_device_binding_rejects_wrong_h (0 ms)
+[ RUN      ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_R
+[       OK ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_R (0 ms)
+[ RUN      ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_Q
+[       OK ] p256_device_binding.cschnorr_fixed_c_128_rejects_wrong_Q (0 ms)
+[ RUN      ] p256_device_binding.prover_verifier_direct_device_binding_mock_values
+[INFO][+   25.361 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    6.793 ms] Direct device-binding prover done
+[INFO][+    4.176 ms] Direct device-binding verify done
+[       OK ] p256_device_binding.prover_verifier_direct_device_binding_mock_values (34 ms)
+[ RUN      ] p256_device_binding.prover_verifier_direct_device_binding_ecdsa_sized_values
+[INFO][+   23.901 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    8.578 ms] ECDSA-sized direct device-binding prover done
+[INFO][+    4.585 ms] ECDSA-sized direct device-binding verify done
+[       OK ] p256_device_binding.prover_verifier_direct_device_binding_ecdsa_sized_values (37 ms)
+[ RUN      ] p256_device_binding.prover_verifier_direct_device_binding_mock_values_2
+[INFO][+   29.195 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.091 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    8.546 ms] Direct device-binding prover done
+[INFO][+    2.856 ms] Direct device-binding verify done
+[       OK ] p256_device_binding.prover_verifier_direct_device_binding_mock_values_2 (40 ms)
+[ RUN      ] p256_device_binding.prover_verifier_direct_device_binding_real_ecdsa_derived_values
+[INFO][+   23.978 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.055 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    8.973 ms] Real-ECDSA-derived direct device-binding prover done
+[INFO][+    5.020 ms] Real-ECDSA-derived direct device-binding verify done
+[       OK ] p256_device_binding.prover_verifier_direct_device_binding_real_ecdsa_derived_values (38 ms)
+[ RUN      ] p256_device_binding.prover_verifier_mac_bound_hidden_q_direct_device_binding_mock_values
+[INFO][+  577.667 ms] Compiled circuit: direct device binding circuit with MAC-bound hidden Q
+[INFO][+    0.057 ms]  depth: 22 wires: 130419 in: 2180 out:60 use:97626 ovh:32793 t:278806 cse:3891 notn:202937
+[INFO][+   89.886 ms] MAC-bound hidden-Q prover done
+[INFO][+   36.075 ms] MAC-bound hidden-Q verifier done
+[       OK ] p256_device_binding.prover_verifier_mac_bound_hidden_q_direct_device_binding_mock_values (703 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_256_by_scalar
+[INFO][+   27.898 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+    0.878 ms] ZK Commit start
+[INFO][+   35.546 ms] ZK Commitment done
+[INFO][+    5.839 ms] ZK sumcheck done
+[INFO][+    0.318 ms] ZK constraints done
+[INFO][+    3.412 ms] Prover Done: flag
+[INFO][+    0.086 ms] ZK Prover done
+[INFO][+    0.123 ms] com:32, sc:7744, com_proof:125004 [910 el, 1320 el, 504 d in 10 rows]: 132780b
+[INFO][+    0.006 ms] zkp len: 132780 bytes
+[INFO][+    0.149 ms] verifier: recv commit
+[INFO][+    0.027 ms] verifier: verify
+[INFO][+   29.222 ms] verify done: ok
+[INFO][+    0.047 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_256_by_scalar (103 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_128_by_scalar
+[INFO][+   10.905 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.057 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+    1.485 ms] ZK Commit start
+[INFO][+   32.967 ms] ZK Commitment done
+[INFO][+    3.011 ms] ZK sumcheck done
+[INFO][+    0.267 ms] ZK constraints done
+[INFO][+    2.453 ms] Prover Done: flag
+[INFO][+    0.034 ms] ZK Prover done
+[INFO][+    0.075 ms] com:32, sc:7104, com_proof:121356 [910 el, 1188 el, 522 d in 9 rows]: 128492b
+[INFO][+    0.000 ms] zkp len: 128492 bytes
+[INFO][+    0.078 ms] verifier: recv commit
+[INFO][+    0.001 ms] verifier: verify
+[INFO][+   23.737 ms] verify done: ok
+[INFO][+    0.057 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_128_by_scalar (75 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_256_fixed_alternating
+[INFO][+   16.907 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.063 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+    2.060 ms] ZK Commit start
+[INFO][+   75.033 ms] ZK Commitment done
+[INFO][+   11.821 ms] ZK sumcheck done
+[INFO][+    1.151 ms] ZK constraints done
+[INFO][+   20.733 ms] Prover Done: flag
+[INFO][+    0.107 ms] ZK Prover done
+[INFO][+    0.379 ms] com:32, sc:5888, com_proof:120268 [910 el, 1188 el, 488 d in 9 rows]: 126188b
+[INFO][+    0.060 ms] zkp len: 126188 bytes
+[INFO][+    0.384 ms] verifier: recv commit
+[INFO][+    0.060 ms] verifier: verify
+[INFO][+   64.577 ms] verify done: ok
+[INFO][+    0.071 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_256_fixed_alternating (193 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_128_fixed_alternating
+[INFO][+    3.324 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.042 ms]  depth: 4 wires: 2437 in: 386 out:2 use:2052 ovh:385 t:3583 cse:1 notn:3840
+[INFO][+    0.363 ms] ZK Commit start
+[INFO][+   27.430 ms] ZK Commitment done
+[INFO][+    1.246 ms] ZK sumcheck done
+[INFO][+    0.159 ms] ZK constraints done
+[INFO][+    2.288 ms] Prover Done: flag
+[INFO][+    0.038 ms] ZK Prover done
+[INFO][+    0.078 ms] com:32, sc:3904, com_proof:116076 [910 el, 1056 el, 489 d in 8 rows]: 120012b
+[INFO][+    0.000 ms] zkp len: 120012 bytes
+[INFO][+    0.096 ms] verifier: recv commit
+[INFO][+    0.021 ms] verifier: verify
+[INFO][+   23.909 ms] verify done: ok
+[INFO][+    0.045 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_128_fixed_alternating (59 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_256_fixed_all_ones
+[INFO][+   19.133 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar all-ones circuit
+[INFO][+    0.107 ms]  depth: 6 wires: 10233 in: 770 out:2 use:7928 ovh:2305 t:19164 cse:766 notn:15582
+[INFO][+    1.739 ms] ZK Commit start
+[INFO][+   32.794 ms] ZK Commitment done
+[INFO][+    8.742 ms] ZK sumcheck done
+[INFO][+    0.651 ms] ZK constraints done
+[INFO][+    6.328 ms] Prover Done: flag
+[INFO][+    0.071 ms] ZK Prover done
+[INFO][+    0.236 ms] com:32, sc:7488, com_proof:125036 [910 el, 1320 el, 505 d in 10 rows]: 132556b
+[INFO][+    0.036 ms] zkp len: 132556 bytes
+[INFO][+    0.311 ms] verifier: recv commit
+[INFO][+    0.034 ms] verifier: verify
+[INFO][+   45.418 ms] verify done: ok
+[INFO][+    0.088 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_256_fixed_all_ones (115 ms)
+[ RUN      ] p256_device_binding.zk_size_p256_scalar_mul_128_fixed_all_ones
+[INFO][+   18.045 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.106 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+    2.342 ms] ZK Commit start
+[INFO][+   75.479 ms] ZK Commitment done
+[INFO][+    7.229 ms] ZK sumcheck done
+[INFO][+    0.864 ms] ZK constraints done
+[INFO][+    8.166 ms] Prover Done: flag
+[INFO][+    0.100 ms] ZK Prover done
+[INFO][+    0.334 ms] com:32, sc:6848, com_proof:116524 [910 el, 1056 el, 503 d in 8 rows]: 123404b
+[INFO][+    0.168 ms] zkp len: 123404 bytes
+[INFO][+    0.453 ms] verifier: recv commit
+[INFO][+    0.054 ms] verifier: verify
+[INFO][+   61.869 ms] verify done: ok
+[INFO][+    0.088 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_p256_scalar_mul_128_fixed_all_ones (175 ms)
+[ RUN      ] p256_device_binding.zk_size_direct_device_binding_mock_values
+[INFO][+   47.908 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.059 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    1.336 ms] ZK Commit start
+[INFO][+   62.496 ms] ZK Commitment done
+[INFO][+    6.362 ms] ZK sumcheck done
+[INFO][+    0.298 ms] ZK constraints done
+[INFO][+    3.136 ms] Prover Done: flag
+[INFO][+    0.213 ms] ZK Prover done
+[INFO][+    0.191 ms] com:32, sc:7744, com_proof:124908 [910 el, 1320 el, 501 d in 10 rows]: 132684b
+[INFO][+    0.029 ms] zkp len: 132684 bytes
+[INFO][+    0.116 ms] verifier: recv commit
+[INFO][+    0.021 ms] verifier: verify
+[INFO][+   26.204 ms] verify done: ok
+[INFO][+    0.040 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_direct_device_binding_mock_values (148 ms)
+[ RUN      ] p256_device_binding.zk_size_direct_device_binding_real_ecdsa_derived_values
+[INFO][+   20.834 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.041 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+    1.060 ms] ZK Commit start
+[INFO][+   29.051 ms] ZK Commitment done
+[INFO][+    6.277 ms] ZK sumcheck done
+[INFO][+    0.357 ms] ZK constraints done
+[INFO][+    3.223 ms] Prover Done: flag
+[INFO][+    0.044 ms] ZK Prover done
+[INFO][+    0.102 ms] com:32, sc:7744, com_proof:125100 [910 el, 1320 el, 507 d in 10 rows]: 132876b
+[INFO][+    0.001 ms] zkp len: 132876 bytes
+[INFO][+    0.112 ms] verifier: recv commit
+[INFO][+    0.020 ms] verifier: verify
+[INFO][+   27.058 ms] verify done: ok
+[INFO][+    0.041 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_direct_device_binding_real_ecdsa_derived_values (88 ms)
+[ RUN      ] p256_device_binding.zk_size_mac_bound_hidden_q_direct_device_binding_mock_values
+[INFO][+  335.528 ms] Compiled circuit: direct device binding circuit with MAC-bound hidden Q
+[INFO][+    0.048 ms]  depth: 22 wires: 130419 in: 2180 out:60 use:97626 ovh:32793 t:278806 cse:3891 notn:202937
+[INFO][+   11.570 ms] ZK Commit start
+[INFO][+   40.356 ms] ZK Commitment done
+[INFO][+   71.003 ms] ZK sumcheck done
+[INFO][+    1.017 ms] ZK constraints done
+[INFO][+    4.756 ms] Prover Done: flag
+[INFO][+    0.055 ms] ZK Prover done
+[INFO][+    0.166 ms] com:32, sc:34240, com_proof:146092 [910 el, 1980 el, 503 d in 15 rows]: 180364b
+[INFO][+    0.024 ms] zkp len: 180364 bytes
+[INFO][+    0.133 ms] verifier: recv commit
+[INFO][+    0.016 ms] verifier: verify
+[INFO][+   77.599 ms] verify done: ok
+[INFO][+    0.045 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_mac_bound_hidden_q_direct_device_binding_mock_values (542 ms)
+[ RUN      ] p256_device_binding.zk_size_cschnorr_fixed_c_128
+[INFO][+    3.414 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.034 ms]  depth: 6 wires: 2475 in: 388 out:2 use:2077 ovh:398 t:3651 cse:8 notn:3879
+[INFO][+    0.420 ms] ZK Commit start
+[INFO][+   25.232 ms] ZK Commitment done
+[INFO][+    1.505 ms] ZK sumcheck done
+[INFO][+    0.270 ms] ZK constraints done
+[INFO][+    2.229 ms] Prover Done: flag
+[INFO][+    0.022 ms] ZK Prover done
+[INFO][+    0.076 ms] com:32, sc:5568, com_proof:116108 [910 el, 1056 el, 490 d in 8 rows]: 121708b
+[INFO][+    0.000 ms] zkp len: 121708 bytes
+[INFO][+    0.064 ms] verifier: recv commit
+[INFO][+    0.027 ms] verifier: verify
+[INFO][+   19.844 ms] verify done: ok
+[INFO][+    0.045 ms] ZK Verify done
+[       OK ] p256_device_binding.zk_size_cschnorr_fixed_c_128 (53 ms)
+[----------] 33 tests from p256_device_binding (2746 ms total)
+
+[----------] Global test environment tear-down
+[==========] 33 tests from 1 test suite ran. (2746 ms total)
+[  PASSED  ] 33 tests.

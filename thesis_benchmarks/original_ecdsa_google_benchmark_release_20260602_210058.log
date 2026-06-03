@@ -1,0 +1,37 @@
+2026-06-02T21:00:58+02:00
+Running ./clang-build-release-official/circuits/ecdsa/verify_test
+Run on (6 X 2419.21 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x3)
+  L1 Instruction 32 KiB (x3)
+  L2 Unified 1280 KiB (x3)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.61, 0.46, 0.39
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+----------------------------------------------------------------------
+Benchmark                            Time             CPU   Iterations
+----------------------------------------------------------------------
+BM_ECDSAZKProver/1_mean       70375028 ns     70364293 ns           10
+BM_ECDSAZKProver/1_median     70090552 ns     70066298 ns           10
+BM_ECDSAZKProver/1_stddev      6357318 ns      6364861 ns           10
+BM_ECDSAZKProver/1_cv             9.03 %          9.05 %            10
+BM_ECDSAZKProver/2_mean       99464885 ns     99449036 ns           10
+BM_ECDSAZKProver/2_median     99150628 ns     99147202 ns           10
+BM_ECDSAZKProver/2_stddev      3798553 ns      3784568 ns           10
+BM_ECDSAZKProver/2_cv             3.82 %          3.81 %            10
+BM_ECDSAZKProver/3_mean      130608218 ns    130594134 ns           10
+BM_ECDSAZKProver/3_median    128409472 ns    128402949 ns           10
+BM_ECDSAZKProver/3_stddev     12147593 ns     12136280 ns           10
+BM_ECDSAZKProver/3_cv             9.30 %          9.29 %            10
+BM_ECDSAZKVerifier/1_mean     45170225 ns     45169854 ns           10
+BM_ECDSAZKVerifier/1_median   44122213 ns     44122209 ns           10
+BM_ECDSAZKVerifier/1_stddev    4597932 ns      4596883 ns           10
+BM_ECDSAZKVerifier/1_cv          10.18 %         10.18 %            10
+BM_ECDSAZKVerifier/2_mean     62397776 ns     62397528 ns           10
+BM_ECDSAZKVerifier/2_median   57642428 ns     57641513 ns           10
+BM_ECDSAZKVerifier/2_stddev   14862346 ns     14862521 ns           10
+BM_ECDSAZKVerifier/2_cv          23.82 %         23.82 %            10
+BM_ECDSAZKVerifier/3_mean     80115297 ns     80087846 ns           10
+BM_ECDSAZKVerifier/3_median   76092214 ns     76091222 ns           10
+BM_ECDSAZKVerifier/3_stddev   11045388 ns     11064475 ns           10
+BM_ECDSAZKVerifier/3_cv          13.79 %         13.82 %            10

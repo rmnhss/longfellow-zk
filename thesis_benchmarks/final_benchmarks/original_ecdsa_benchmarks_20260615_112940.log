@@ -1,0 +1,61 @@
+2026-06-15T11:43:55+02:00
+Running ./clang-build-release/circuits/ecdsa/verify_test
+Run on (6 X 2419 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x3)
+  L1 Instruction 32 KiB (x3)
+  L2 Unified 1280 KiB (x3)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.06, 0.28, 0.25
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+--------------------------------------------------------------------------
+Benchmark                                Time             CPU   Iterations
+--------------------------------------------------------------------------
+BM_ECDSASumcheckProver/1_mean     12345059 ns     12506415 ns           10
+BM_ECDSASumcheckProver/1_median   12135711 ns     12315283 ns           10
+BM_ECDSASumcheckProver/1_stddev     880061 ns       837022 ns           10
+BM_ECDSASumcheckProver/1_cv           7.13 %          6.69 %            10
+BM_ECDSASumcheckProver/2_mean     25658483 ns     26818209 ns           10
+BM_ECDSASumcheckProver/2_median   25636932 ns     26773197 ns           10
+BM_ECDSASumcheckProver/2_stddev    2588917 ns      2641640 ns           10
+BM_ECDSASumcheckProver/2_cv          10.09 %          9.85 %            10
+BM_ECDSASumcheckProver/3_mean     37094208 ns     38853929 ns           10
+BM_ECDSASumcheckProver/3_median   36812778 ns     38677272 ns           10
+BM_ECDSASumcheckProver/3_stddev    2286938 ns      2454961 ns           10
+BM_ECDSASumcheckProver/3_cv           6.17 %          6.32 %            10
+BM_ECDSACommit/1_mean             31513289 ns     32227015 ns           10
+BM_ECDSACommit/1_median           30774354 ns     31596090 ns           10
+BM_ECDSACommit/1_stddev            1941509 ns      1955877 ns           10
+BM_ECDSACommit/1_cv                   6.16 %          6.07 %            10
+BM_ECDSACommit/2_mean             35903847 ns     36907703 ns           10
+BM_ECDSACommit/2_median           35817133 ns     36903159 ns           10
+BM_ECDSACommit/2_stddev            1712043 ns      1367969 ns           10
+BM_ECDSACommit/2_cv                   4.77 %          3.71 %            10
+BM_ECDSACommit/3_mean             46437526 ns     48804382 ns           10
+BM_ECDSACommit/3_median           44790419 ns     47114410 ns           10
+BM_ECDSACommit/3_stddev            3554904 ns      3788563 ns           10
+BM_ECDSACommit/3_cv                   7.66 %          7.76 %            10
+BM_ECDSAZKProver/1_mean           48617008 ns     50725027 ns           10
+BM_ECDSAZKProver/1_median         47283959 ns     49298356 ns           10
+BM_ECDSAZKProver/1_stddev          3659399 ns      3597752 ns           10
+BM_ECDSAZKProver/1_cv                 7.53 %          7.09 %            10
+BM_ECDSAZKProver/2_mean           74360111 ns     75662612 ns           10
+BM_ECDSAZKProver/2_median         71462969 ns     73088712 ns           10
+BM_ECDSAZKProver/2_stddev          6625445 ns      7280912 ns           10
+BM_ECDSAZKProver/2_cv                 8.91 %          9.62 %            10
+BM_ECDSAZKProver/3_mean           87739507 ns     91019409 ns           10
+BM_ECDSAZKProver/3_median         83885279 ns     87868601 ns           10
+BM_ECDSAZKProver/3_stddev         11960295 ns     10120996 ns           10
+BM_ECDSAZKProver/3_cv                13.63 %         11.12 %            10
+BM_ECDSAZKVerifier/1_mean         32282884 ns     33800973 ns           10
+BM_ECDSAZKVerifier/1_median       32902399 ns     34439360 ns           10
+BM_ECDSAZKVerifier/1_stddev        2171543 ns      2388143 ns           10
+BM_ECDSAZKVerifier/1_cv               6.73 %          7.07 %            10
+BM_ECDSAZKVerifier/2_mean         40234038 ns     41426574 ns           10
+BM_ECDSAZKVerifier/2_median       38838272 ns     39854856 ns           10
+BM_ECDSAZKVerifier/2_stddev        3581573 ns      3783797 ns           10
+BM_ECDSAZKVerifier/2_cv               8.90 %          9.13 %            10
+BM_ECDSAZKVerifier/3_mean         52938988 ns     53904521 ns           10
+BM_ECDSAZKVerifier/3_median       51622921 ns     52628965 ns           10
+BM_ECDSAZKVerifier/3_stddev        4518038 ns      3842504 ns           10
+BM_ECDSAZKVerifier/3_cv               8.53 %          7.13 %            10

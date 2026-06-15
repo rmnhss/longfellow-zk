@@ -32,6 +32,13 @@
     // for benchmarking:
     #include "benchmark/benchmark.h"
 
+    // last minute tests
+    #include "algebra/convolution.h"
+    #include "algebra/fp2.h"
+    #include "algebra/reed_solomon.h"
+    #include "random/transcript.h"
+
+
 
 //  We follow the same same structure as verify_circuit.h, but instead of verifying a signature, we verify scalar multiplication, point addition, and the direct device binding equation zK = H + Q.
 // We also have a 128-bit scalar multiplication experiment and a fixed-scalar multiplication experiment, which are structured similarly to the 256-bit variable-scalar version.
@@ -739,7 +746,7 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
     // === FIXED-SCALAR EXPERIMENT END ===
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_circuit() {
+    make_scalar_mul_circuit(bool dump = true) {
         // this mimics verify_test.cc make_circuit function from original repo 
         // but for the scalar multiplication circuit instead of the signature verification circuit.
         using CompilerBackend = CompilerBackend<Fp256Base>;
@@ -766,12 +773,14 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         circuit.verify_scalar_mul_256(px, py, rx, ry, w);
         
         auto CIRCUIT = Q.mkcircuit(1);
-        dump_info("scalar multiplication circuit", Q);
+        if (dump) {
+            dump_info("scalar multiplication circuit", Q);
+        }
         return CIRCUIT;
     }
     // === 128-BIT EXPERIMENT ===
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_128_circuit() {
+    make_scalar_mul_128_circuit(bool dump = true) {
         using CompilerBackendT = CompilerBackend<Fp256Base>;
         using LogicCircuit = Logic<Fp256Base, CompilerBackendT>;
         using ScalarMulCircuit = P256DeviceBindingCircuit<LogicCircuit, P256>;
@@ -796,7 +805,9 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         circuit.verify_scalar_mul_128(px, py, rx, ry, w);
 
         auto CIRCUIT = Q.mkcircuit(1);
-        dump_info("scalar multiplication 128-bit circuit", Q);
+        if (dump){
+            dump_info("scalar multiplication 128-bit circuit", Q);
+        }
         return CIRCUIT;
     }
     // === 128-BIT EXPERIMENT END ===
@@ -905,7 +916,8 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
     template <size_t ScalarBits>
     std::unique_ptr<Circuit<Fp256Base>>
     make_scalar_mul_fixed_circuit(Fp256Base::N fixed_scalar,
-                                const char* circuit_name) {
+                                const char* circuit_name,
+                                bool dump = true) {
         using CompilerBackendT = CompilerBackend<Fp256Base>;
         using LogicCircuit = Logic<Fp256Base, CompilerBackendT>;
         using ScalarMulCircuit = P256DeviceBindingCircuit<LogicCircuit, P256>;
@@ -930,45 +942,51 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         circuit.template verify_scalar_mul_fixed<ScalarBits>(px, py, rx, ry, fixed_scalar, w);
 
         auto CIRCUIT = Q.mkcircuit(1);
-        dump_info(circuit_name, Q);
+        if (dump) {
+            dump_info(circuit_name, Q);
+        }
         return CIRCUIT;
     }
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_256_fixed_circuit() {
+    make_scalar_mul_256_fixed_circuit(bool dump = true) {
         return make_scalar_mul_fixed_circuit<256>(
             fixed_scalar_256_alternating(),
-            "scalar multiplication 256-bit fixed-scalar circuit"
+            "scalar multiplication 256-bit fixed-scalar circuit",
+            dump
         );
     }
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_128_fixed_circuit() {
+    make_scalar_mul_128_fixed_circuit(bool dump = true) {
         return make_scalar_mul_fixed_circuit<128>(
             fixed_scalar_128_alternating(),
-            "scalar multiplication 128-bit fixed-scalar circuit"
+            "scalar multiplication 128-bit fixed-scalar circuit",
+            dump
         );
     }
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_256_fixed_all_ones_circuit() {
+    make_scalar_mul_256_fixed_all_ones_circuit(bool dump = true) {
         return make_scalar_mul_fixed_circuit<256>(
             fixed_scalar_256_all_ones(),
-            "scalar multiplication 256-bit fixed-scalar all-ones circuit"
+            "scalar multiplication 256-bit fixed-scalar all-ones circuit",
+            dump
         );
     }
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_scalar_mul_128_fixed_all_ones_circuit() {
+    make_scalar_mul_128_fixed_all_ones_circuit(bool dump = true) {
         return make_scalar_mul_fixed_circuit<128>(
             fixed_scalar_128_all_ones(),
-            "scalar multiplication 128-bit fixed-scalar all-ones circuit"
+            "scalar multiplication 128-bit fixed-scalar all-ones circuit",
+            dump
         );
     }
     // === FIXED-SCALAR EXPERIMENT END ===
 
     std::unique_ptr<Circuit<Fp256Base>>
-    make_direct_device_binding_circuit() {
+    make_direct_device_binding_circuit(bool dump = true) {
         using CompilerBackend = CompilerBackend<Fp256Base>;
         using LogicCircuit = Logic<Fp256Base, CompilerBackend>;
         using DeviceBindingCircuit = P256DeviceBindingCircuit<LogicCircuit, P256>;
@@ -1004,7 +1022,9 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         );
 
         auto CIRCUIT = Qc.mkcircuit(1);
-        dump_info("direct device binding circuit", Qc);
+        if (dump) {
+            dump_info("direct device binding circuit", Qc);
+        }
         return CIRCUIT;
     }
 
@@ -1332,7 +1352,7 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
 
     // Committed Schnorr Protocol Circuit with fixed 128-bit scalar
     std::unique_ptr<Circuit<Fp256Base>>
-    make_cschnorr_fixed_c_128_circuit() {
+    make_cschnorr_fixed_c_128_circuit(bool dump = true) {
         using CompilerBackendT = CompilerBackend<Fp256Base>;
         using LogicCircuit = Logic<Fp256Base, CompilerBackendT>;
         using DeviceBindingCircuit = P256DeviceBindingCircuit<LogicCircuit, P256>;
@@ -1372,7 +1392,9 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         );
 
         auto CIRCUIT = Qc.mkcircuit(1);
-        dump_info("CSchnorr T = R + cQ fixed-128 circuit", Qc);
+        if (dump) {
+            dump_info("CSchnorr T = R + cQ fixed-128 circuit", Qc);
+        }
         return CIRCUIT;
     }
 
@@ -3260,6 +3282,672 @@ namespace { //anonymous namespace for the test. Nothing outside of this file can
         }
     }
     BENCHMARK(BM_P256ScalarMul128FixedAllOnes_RunVerifier);
+    static void BM_P256ScalarMul256_BuildCircuit(benchmark::State& state) {
+    for (auto _ : state) {
+        auto circuit = make_scalar_mul_circuit(false);
+        benchmark::DoNotOptimize(circuit.get());
+        benchmark::ClobberMemory();
+    }
+    }
+
+    BENCHMARK(BM_P256ScalarMul256_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    static void BM_P256ScalarMul128_BuildCircuit(benchmark::State& state) {
+        for (auto _ : state) {
+            auto circuit = make_scalar_mul_128_circuit(false);
+            benchmark::DoNotOptimize(circuit.get());
+            benchmark::ClobberMemory();
+        }
+    }
+    BENCHMARK(BM_P256ScalarMul128_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    static void BM_P256ScalarMul256Fixed_BuildCircuit(benchmark::State& state) {
+        for (auto _ : state) {
+            auto circuit = make_scalar_mul_256_fixed_circuit(false);
+            benchmark::DoNotOptimize(circuit.get());
+            benchmark::ClobberMemory();
+        }
+    }
+    BENCHMARK(BM_P256ScalarMul256Fixed_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    static void BM_P256ScalarMul128Fixed_BuildCircuit(benchmark::State& state) {
+        for (auto _ : state) {
+            auto circuit = make_scalar_mul_128_fixed_circuit(false);
+            benchmark::DoNotOptimize(circuit.get());
+            benchmark::ClobberMemory();
+        }
+    }
+    BENCHMARK(BM_P256ScalarMul128Fixed_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    static void BM_DirectDeviceBinding_BuildCircuit(benchmark::State& state) {
+        for (auto _ : state) {
+            auto circuit = make_direct_device_binding_circuit(false);
+            benchmark::DoNotOptimize(circuit.get());
+            benchmark::ClobberMemory();
+        }
+    }
+    BENCHMARK(BM_DirectDeviceBinding_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    static void BM_CSchnorrFixedC128_BuildCircuit(benchmark::State& state) {
+        for (auto _ : state) {
+            auto circuit = make_cschnorr_fixed_c_128_circuit(false);
+            benchmark::DoNotOptimize(circuit.get());
+            benchmark::ClobberMemory();
+        }
+    }
+    BENCHMARK(BM_CSchnorrFixedC128_BuildCircuit)->Unit(benchmark::kMillisecond);
+
+    // ================================================================
+    // Full Longfellow ZK benchmarks
+    // ================================================================
+    // These benchmarks use the full ZK path:
+    //   ZkProof + ZkProver + ZkVerifier + ReedSolomonFactory
+    //
+    // This is different from the lower-level helper path:
+    //   Proof + run_prover + run_verifier
+    //
+    // Parameter choice:
+    //   rate = 1/7
+    //   queries = 132
+    //
+    // This matches the parameters used in the Longfellow ZK original repository.
+    // ================================================================
+
+    static constexpr size_t kFullZKRate = 7;
+    static constexpr size_t kFullZKQueries = 132;
+
+    using P256F2 = Fp2<Fp256Base>;
+    using P256FftExtConvolutionFactory =
+        FFTExtConvolutionFactory<Fp256Base, P256F2>;
+    using P256RSFactory =
+        ReedSolomonFactory<Fp256Base, P256FftExtConvolutionFactory>;
+
+    static constexpr uint8_t kFullZKTranscriptLabel[] =
+        "p256_device_binding_full_zk_bench";
+
+    struct P256FullZKBackend {
+        P256F2 f2;
+        P256F2::Elt omega;
+        P256FftExtConvolutionFactory fft;
+        P256RSFactory rsf;
+
+        P256FullZKBackend()
+            : f2(p256_base),
+            omega(f2.of_string(kP256OmegaX, kP256OmegaY)),
+            fft(p256_base, f2, omega, kP256OmegaOrder),
+            rsf(fft, p256_base) {}
+    };
+
+    using FullZKMakeCircuitFn =
+        std::unique_ptr<Circuit<Fp256Base>> (*)();
+
+    using FullZKFillInputFn =
+        void (*)(const Circuit<Fp256Base>& circuit,
+                Dense<Fp256Base>& W,
+                bool prover);
+
+    // ------------------------------------------------------------
+    // Circuit makers
+    // ------------------------------------------------------------
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_scalar_mul_256_circuit() {
+        return make_scalar_mul_circuit(/*dump=*/false);
+    }
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_scalar_mul_128_circuit() {
+        return make_scalar_mul_128_circuit(/*dump=*/false);
+    }
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_scalar_mul_256_fixed_circuit() {
+        return make_scalar_mul_256_fixed_circuit(/*dump=*/false);
+    }
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_scalar_mul_128_fixed_circuit() {
+        return make_scalar_mul_128_fixed_circuit(/*dump=*/false);
+    }
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_direct_device_binding_circuit() {
+        return make_direct_device_binding_circuit(/*dump=*/false);
+    }
+
+    static std::unique_ptr<Circuit<Fp256Base>>
+    make_full_zk_cschnorr_fixed_c_128_circuit() {
+        return make_cschnorr_fixed_c_128_circuit(/*dump=*/false);
+    }
+
+    // ------------------------------------------------------------
+    // Input fillers
+    // ------------------------------------------------------------
+
+    static void fill_full_zk_scalar_mul_256_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        Fp256Base::N scalar(123456789);
+        fill_scalar_mul_input(W, scalar, prover);
+    }
+
+    static void fill_full_zk_scalar_mul_128_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        Fp256Base::N scalar(123456789);
+        fill_scalar_mul_128_input(W, scalar, prover);
+    }
+
+    static void fill_full_zk_scalar_mul_256_fixed_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        fill_scalar_mul_256_fixed_input(W, prover);
+    }
+
+    static void fill_full_zk_scalar_mul_128_fixed_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        fill_scalar_mul_128_fixed_input(W, prover);
+    }
+
+    static void fill_full_zk_direct_device_binding_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        P256::ECPoint K;
+        P256::ECPoint H;
+        P256::ECPoint Q;
+        ScalarMul256WitnessValues<P256> z_witness_values;
+
+        make_mock_direct_device_binding_values(
+            K,
+            H,
+            Q,
+            z_witness_values
+        );
+
+        fill_direct_device_binding_input(
+            W,
+            K,
+            H,
+            Q,
+            z_witness_values,
+            prover
+        );
+    }
+
+    static void fill_full_zk_cschnorr_fixed_c_128_input(
+        const Circuit<Fp256Base>& circuit,
+        Dense<Fp256Base>& W,
+        bool prover) {
+        (void)circuit;
+
+        P256::ECPoint Q;
+        P256::ECPoint R;
+        P256::ECPoint T;
+        FixedScalarMulWitnessValues<P256, 128> cQ_witness_values;
+
+        make_mock_cschnorr_values(
+            Q,
+            R,
+            T,
+            cQ_witness_values
+        );
+
+        fill_cschnorr_fixed_c_128_input(
+            W,
+            Q,
+            R,
+            T,
+            cQ_witness_values,
+            prover
+        );
+    }
+
+    // ------------------------------------------------------------
+    // Generic full-ZK benchmark helpers
+    // ------------------------------------------------------------
+
+    static void run_full_zk_commit_benchmark(
+        benchmark::State& state,
+        FullZKMakeCircuitFn make_circuit,
+        FullZKFillInputFn fill_input) {
+        set_log_level(ERROR);
+
+        std::unique_ptr<Circuit<Fp256Base>> CIRCUIT = make_circuit();
+
+        auto W = Dense<Fp256Base>(1, CIRCUIT->ninputs);
+        fill_input(*CIRCUIT, W, /*prover=*/true);
+
+        P256FullZKBackend backend;
+        SecureRandomEngine rng;
+
+        ZkProof<Fp256Base> zkpr(
+            *CIRCUIT,
+            kFullZKRate,
+            kFullZKQueries
+        );
+
+        ZkProver<Fp256Base, P256RSFactory> prover(
+            *CIRCUIT,
+            p256_base,
+            backend.rsf
+        );
+
+        state.counters["zk_rate"] = static_cast<double>(kFullZKRate);
+        state.counters["zk_queries"] = static_cast<double>(kFullZKQueries);
+
+        for (auto _ : state) {
+            Transcript tp(
+                const_cast<uint8_t*>(kFullZKTranscriptLabel),
+                sizeof(kFullZKTranscriptLabel) - 1
+            );
+
+            prover.commit(zkpr, W, tp, rng);
+
+            benchmark::DoNotOptimize(&zkpr);
+            benchmark::ClobberMemory();
+        }
+    }
+
+    static void run_full_zk_commit_prove_benchmark(
+        benchmark::State& state,
+        FullZKMakeCircuitFn make_circuit,
+        FullZKFillInputFn fill_input) {
+        set_log_level(ERROR);
+
+        std::unique_ptr<Circuit<Fp256Base>> CIRCUIT = make_circuit();
+
+        auto W = Dense<Fp256Base>(1, CIRCUIT->ninputs);
+        fill_input(*CIRCUIT, W, /*prover=*/true);
+
+        P256FullZKBackend backend;
+        SecureRandomEngine rng;
+
+        ZkProof<Fp256Base> zkpr(
+            *CIRCUIT,
+            kFullZKRate,
+            kFullZKQueries
+        );
+
+        ZkProver<Fp256Base, P256RSFactory> prover(
+            *CIRCUIT,
+            p256_base,
+            backend.rsf
+        );
+
+        state.counters["zk_rate"] = static_cast<double>(kFullZKRate);
+        state.counters["zk_queries"] = static_cast<double>(kFullZKQueries);
+
+        for (auto _ : state) {
+            Transcript tp(
+                const_cast<uint8_t*>(kFullZKTranscriptLabel),
+                sizeof(kFullZKTranscriptLabel) - 1
+            );
+
+            prover.commit(zkpr, W, tp, rng);
+            prover.prove(zkpr, W, tp);
+
+            benchmark::DoNotOptimize(&zkpr);
+            benchmark::ClobberMemory();
+        }
+    }
+
+    static void run_full_zk_verifier_benchmark(
+        benchmark::State& state,
+        FullZKMakeCircuitFn make_circuit,
+        FullZKFillInputFn fill_input) {
+        set_log_level(ERROR);
+
+        std::unique_ptr<Circuit<Fp256Base>> CIRCUIT = make_circuit();
+
+        auto W = Dense<Fp256Base>(1, CIRCUIT->ninputs);
+        fill_input(*CIRCUIT, W, /*prover=*/true);
+
+        auto pub = Dense<Fp256Base>(1, CIRCUIT->npub_in);
+        fill_input(*CIRCUIT, pub, /*prover=*/false);
+
+        P256FullZKBackend backend;
+        SecureRandomEngine rng;
+
+        ZkProof<Fp256Base> zkpr(
+            *CIRCUIT,
+            kFullZKRate,
+            kFullZKQueries
+        );
+
+        ZkProver<Fp256Base, P256RSFactory> prover(
+            *CIRCUIT,
+            p256_base,
+            backend.rsf
+        );
+
+        {
+            Transcript tp(
+                const_cast<uint8_t*>(kFullZKTranscriptLabel),
+                sizeof(kFullZKTranscriptLabel) - 1
+            );
+
+            prover.commit(zkpr, W, tp, rng);
+            prover.prove(zkpr, W, tp);
+        }
+
+        ZkVerifier<Fp256Base, P256RSFactory> verifier(
+            *CIRCUIT,
+            backend.rsf,
+            kFullZKRate,
+            kFullZKQueries,
+            p256_base
+        );
+
+        state.counters["zk_rate"] = static_cast<double>(kFullZKRate);
+        state.counters["zk_queries"] = static_cast<double>(kFullZKQueries);
+
+        for (auto _ : state) {
+            Transcript tv(
+                const_cast<uint8_t*>(kFullZKTranscriptLabel),
+                sizeof(kFullZKTranscriptLabel) - 1
+            );
+
+            verifier.recv_commitment(zkpr, tv);
+            verifier.verify(zkpr, pub, tv);
+
+            benchmark::DoNotOptimize(&zkpr);
+            benchmark::ClobberMemory();
+        }
+    }
+
+    // ------------------------------------------------------------
+    // Sanity tests: full ZK path accepts
+    // ------------------------------------------------------------
+
+    static void run_full_zk_acceptance_test(
+        FullZKMakeCircuitFn make_circuit,
+        FullZKFillInputFn fill_input) {
+        set_log_level(ERROR);
+
+        std::unique_ptr<Circuit<Fp256Base>> CIRCUIT = make_circuit();
+
+        auto W = Dense<Fp256Base>(1, CIRCUIT->ninputs);
+        fill_input(*CIRCUIT, W, /*prover=*/true);
+
+        auto pub = Dense<Fp256Base>(1, CIRCUIT->npub_in);
+        fill_input(*CIRCUIT, pub, /*prover=*/false);
+
+        P256FullZKBackend backend;
+        SecureRandomEngine rng;
+
+        ZkProof<Fp256Base> zkpr(
+            *CIRCUIT,
+            kFullZKRate,
+            kFullZKQueries
+        );
+
+        ZkProver<Fp256Base, P256RSFactory> prover(
+            *CIRCUIT,
+            p256_base,
+            backend.rsf
+        );
+
+        Transcript tp(
+            const_cast<uint8_t*>(kFullZKTranscriptLabel),
+            sizeof(kFullZKTranscriptLabel) - 1
+        );
+
+        prover.commit(zkpr, W, tp, rng);
+        prover.prove(zkpr, W, tp);
+
+        ZkVerifier<Fp256Base, P256RSFactory> verifier(
+            *CIRCUIT,
+            backend.rsf,
+            kFullZKRate,
+            kFullZKQueries,
+            p256_base
+        );
+
+        Transcript tv(
+            const_cast<uint8_t*>(kFullZKTranscriptLabel),
+            sizeof(kFullZKTranscriptLabel) - 1
+        );
+
+        verifier.recv_commitment(zkpr, tv);
+        verifier.verify(zkpr, pub, tv);
+    }
+
+    TEST(p256_device_binding_full_zk, scalar_mul_256_accepts) {
+        run_full_zk_acceptance_test(
+            make_full_zk_scalar_mul_256_circuit,
+            fill_full_zk_scalar_mul_256_input
+        );
+    }
+
+    TEST(p256_device_binding_full_zk, direct_device_binding_accepts) {
+        run_full_zk_acceptance_test(
+            make_full_zk_direct_device_binding_circuit,
+            fill_full_zk_direct_device_binding_input
+        );
+    }
+
+    TEST(p256_device_binding_full_zk, cschnorr_fixed_c_128_accepts) {
+        run_full_zk_acceptance_test(
+            make_full_zk_cschnorr_fixed_c_128_circuit,
+            fill_full_zk_cschnorr_fixed_c_128_input
+        );
+    }
+
+    // ------------------------------------------------------------
+    // Full-ZK commit benchmarks
+    // ------------------------------------------------------------
+
+    static void BM_FullZK_P256ScalarMul256_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_circuit,
+            fill_full_zk_scalar_mul_256_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_circuit,
+            fill_full_zk_scalar_mul_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul256Fixed_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_fixed_circuit,
+            fill_full_zk_scalar_mul_256_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256Fixed_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128Fixed_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_fixed_circuit,
+            fill_full_zk_scalar_mul_128_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128Fixed_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_DirectDeviceBinding_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_direct_device_binding_circuit,
+            fill_full_zk_direct_device_binding_input
+        );
+    }
+    BENCHMARK(BM_FullZK_DirectDeviceBinding_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_CSchnorrFixedC128_Commit(benchmark::State& state) {
+        run_full_zk_commit_benchmark(
+            state,
+            make_full_zk_cschnorr_fixed_c_128_circuit,
+            fill_full_zk_cschnorr_fixed_c_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_CSchnorrFixedC128_Commit)
+        ->Unit(benchmark::kMillisecond);
+
+    // ------------------------------------------------------------
+    // Full-ZK commit + prove benchmarks
+    // ------------------------------------------------------------
+
+    static void BM_FullZK_P256ScalarMul256_CommitProve(benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_circuit,
+            fill_full_zk_scalar_mul_256_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128_CommitProve(benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_circuit,
+            fill_full_zk_scalar_mul_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul256Fixed_CommitProve(
+        benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_fixed_circuit,
+            fill_full_zk_scalar_mul_256_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256Fixed_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128Fixed_CommitProve(
+        benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_fixed_circuit,
+            fill_full_zk_scalar_mul_128_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128Fixed_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_DirectDeviceBinding_CommitProve(
+        benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_direct_device_binding_circuit,
+            fill_full_zk_direct_device_binding_input
+        );
+    }
+    BENCHMARK(BM_FullZK_DirectDeviceBinding_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_CSchnorrFixedC128_CommitProve(
+        benchmark::State& state) {
+        run_full_zk_commit_prove_benchmark(
+            state,
+            make_full_zk_cschnorr_fixed_c_128_circuit,
+            fill_full_zk_cschnorr_fixed_c_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_CSchnorrFixedC128_CommitProve)
+        ->Unit(benchmark::kMillisecond);
+
+    // ------------------------------------------------------------
+    // Full-ZK verifier benchmarks
+    // ------------------------------------------------------------
+
+    static void BM_FullZK_P256ScalarMul256_Verifier(benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_circuit,
+            fill_full_zk_scalar_mul_256_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128_Verifier(benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_circuit,
+            fill_full_zk_scalar_mul_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul256Fixed_Verifier(
+        benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_scalar_mul_256_fixed_circuit,
+            fill_full_zk_scalar_mul_256_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul256Fixed_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_P256ScalarMul128Fixed_Verifier(
+        benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_scalar_mul_128_fixed_circuit,
+            fill_full_zk_scalar_mul_128_fixed_input
+        );
+    }
+    BENCHMARK(BM_FullZK_P256ScalarMul128Fixed_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_DirectDeviceBinding_Verifier(benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_direct_device_binding_circuit,
+            fill_full_zk_direct_device_binding_input
+        );
+    }
+    BENCHMARK(BM_FullZK_DirectDeviceBinding_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+    static void BM_FullZK_CSchnorrFixedC128_Verifier(benchmark::State& state) {
+        run_full_zk_verifier_benchmark(
+            state,
+            make_full_zk_cschnorr_fixed_c_128_circuit,
+            fill_full_zk_cschnorr_fixed_c_128_input
+        );
+    }
+    BENCHMARK(BM_FullZK_CSchnorrFixedC128_Verifier)
+        ->Unit(benchmark::kMillisecond);
+
+
 
 }  // namespace
 }  // namespace proofs

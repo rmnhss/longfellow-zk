@@ -1,0 +1,12 @@
+BM_ECDSASumcheckProver/1_median   12135711 ns     12315283 ns           10
+BM_ECDSASumcheckProver/2_median   25636932 ns     26773197 ns           10
+BM_ECDSASumcheckProver/3_median   36812778 ns     38677272 ns           10
+BM_ECDSACommit/1_median           30774354 ns     31596090 ns           10
+BM_ECDSACommit/2_median           35817133 ns     36903159 ns           10
+BM_ECDSACommit/3_median           44790419 ns     47114410 ns           10
+BM_ECDSAZKProver/1_median         47283959 ns     49298356 ns           10
+BM_ECDSAZKProver/2_median         71462969 ns     73088712 ns           10
+BM_ECDSAZKProver/3_median         83885279 ns     87868601 ns           10
+BM_ECDSAZKVerifier/1_median       32902399 ns     34439360 ns           10
+BM_ECDSAZKVerifier/2_median       38838272 ns     39854856 ns           10
+BM_ECDSAZKVerifier/3_median       51622921 ns     52628965 ns           10

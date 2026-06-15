@@ -1,0 +1,2 @@
+-rwxr-xr-x 1 ramon ramon 888K Jun  3 12:16 ./clang-build-release/circuits/ecdsa/verify_test
+-rwxr-xr-x 1 ramon ramon 1.2M Jun 15 11:30 ./clang-build-release/device_binding/p256_device_binding_test

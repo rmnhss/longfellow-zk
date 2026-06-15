@@ -1,0 +1,429 @@
+2026-06-15T11:34:13+02:00
+Running ./clang-build-release/device_binding/p256_device_binding_test
+Run on (6 X 2419 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x3)
+  L1 Instruction 32 KiB (x3)
+  L2 Unified 1280 KiB (x3)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.00, 0.04, 0.09
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+[INFO][+   28.486 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.058 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   37.945 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.048 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   72.481 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  675.865 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  623.493 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.027 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  603.527 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  670.675 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.037 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  645.426 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.054 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  629.207 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  631.553 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.038 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  640.290 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.039 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  625.649 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.044 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+---------------------------------------------------------------------------------------------
+Benchmark                                                   Time             CPU   Iterations
+---------------------------------------------------------------------------------------------
+BM_P256ScalarMul256_RunProver_mean                    4528562 ns      4698670 ns           10
+BM_P256ScalarMul256_RunProver_median                  4493908 ns      4662806 ns           10
+BM_P256ScalarMul256_RunProver_stddev                   171333 ns       177786 ns           10
+BM_P256ScalarMul256_RunProver_cv                         3.78 %          3.78 %            10
+[INFO][+  609.065 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   28.146 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.036 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+   49.264 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.036 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  266.092 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.056 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  719.732 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.058 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  775.360 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.060 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  778.386 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  709.330 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  860.011 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.042 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  763.790 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.054 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  764.122 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  763.836 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.047 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+[INFO][+  758.494 ms] Compiled circuit: scalar multiplication circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 13549 in: 1026 out:2 use:9461 ovh:4088 t:23499 cse:770 notn:16609
+BM_P256ScalarMul256_RunVerifier_mean                  2655867 ns      2757287 ns           10
+BM_P256ScalarMul256_RunVerifier_median                2666381 ns      2768810 ns           10
+BM_P256ScalarMul256_RunVerifier_stddev                 154253 ns       160335 ns           10
+BM_P256ScalarMul256_RunVerifier_cv                       5.81 %          5.81 %            10
+[INFO][+  695.361 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.033 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+   11.712 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.035 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+   31.215 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  239.565 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  671.703 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  672.700 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.080 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  667.301 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.036 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  685.805 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.069 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  710.038 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.075 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  683.032 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.042 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  683.526 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  782.301 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.038 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  816.406 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.041 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+BM_P256ScalarMul128_RunProver_mean                    2397718 ns      2487001 ns           10
+BM_P256ScalarMul128_RunProver_median                  2306185 ns      2392014 ns           10
+BM_P256ScalarMul128_RunProver_stddev                   177399 ns       183982 ns           10
+BM_P256ScalarMul128_RunProver_cv                         7.40 %          7.40 %            10
+[INFO][+  744.410 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.042 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+   12.526 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+   27.214 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  150.442 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.044 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  606.852 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.043 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  628.235 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.053 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  655.814 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.061 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  604.917 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.056 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  600.869 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  605.676 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.076 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  628.611 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.053 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  596.881 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+[INFO][+  617.241 ms] Compiled circuit: scalar multiplication 128-bit circuit
+[INFO][+    0.031 ms]  depth: 6 wires: 6765 in: 514 out:2 use:4725 ovh:2040 t:11723 cse:386 notn:8289
+BM_P256ScalarMul128_RunVerifier_mean                  1241844 ns      1287999 ns           10
+BM_P256ScalarMul128_RunVerifier_median                1224320 ns      1269941 ns           10
+BM_P256ScalarMul128_RunVerifier_stddev                  36023 ns        37551 ns           10
+BM_P256ScalarMul128_RunVerifier_cv                       2.90 %          2.92 %            10
+[INFO][+  603.187 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.044 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+    7.388 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.038 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+   21.502 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.054 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  156.956 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.040 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  665.728 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.038 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  663.995 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.046 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  675.774 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.045 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  683.680 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.048 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  755.734 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.102 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  891.341 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.084 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  900.356 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.053 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  825.427 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.072 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  880.494 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.070 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+BM_P256ScalarMul128Fixed_RunProver_mean               1719354 ns      1782869 ns           10
+BM_P256ScalarMul128Fixed_RunProver_median             1714250 ns      1778070 ns           10
+BM_P256ScalarMul128Fixed_RunProver_stddev              215718 ns       224879 ns           10
+BM_P256ScalarMul128Fixed_RunProver_cv                   12.55 %         12.61 %            10
+[INFO][+  788.948 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.040 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+    9.058 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.047 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+   19.317 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.106 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+   91.906 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.049 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  621.018 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.065 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  888.651 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.040 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  629.830 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.056 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  846.553 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.050 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  705.832 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.053 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  633.085 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.044 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  590.540 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.051 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  567.310 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.044 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+[INFO][+  581.808 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar circuit
+[INFO][+    0.062 ms]  depth: 5 wires: 3583 in: 386 out:189 use:2813 ovh:770 t:6370 cse:190 notn:5977
+BM_P256ScalarMul128Fixed_RunVerifier_mean              819978 ns       851684 ns           10
+BM_P256ScalarMul128Fixed_RunVerifier_median            771196 ns       800910 ns           10
+BM_P256ScalarMul128Fixed_RunVerifier_stddev            135041 ns       140762 ns           10
+BM_P256ScalarMul128Fixed_RunVerifier_cv                 16.47 %         16.53 %            10
+[INFO][+  673.566 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.056 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+   28.352 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.061 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+   76.788 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  594.210 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.034 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  625.061 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  548.691 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  557.177 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.043 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  559.161 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  616.457 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.077 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  584.744 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  572.756 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.055 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  570.755 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+BM_DirectDeviceBinding_RunProver_mean                 4697061 ns      4872125 ns           10
+BM_DirectDeviceBinding_RunProver_median               4649225 ns      4822397 ns           10
+BM_DirectDeviceBinding_RunProver_stddev                224210 ns       232517 ns           10
+BM_DirectDeviceBinding_RunProver_cv                      4.77 %          4.77 %            10
+[INFO][+  613.914 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+   30.516 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+   71.022 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  349.555 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.047 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  683.700 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.073 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  597.366 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  572.053 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  546.836 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  578.154 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  621.273 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.061 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  565.539 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.062 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  527.884 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.060 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+[INFO][+  700.193 ms] Compiled circuit: direct device binding circuit
+[INFO][+    0.060 ms]  depth: 6 wires: 13574 in: 1028 out:2 use:9488 ovh:4086 t:23549 cse:777 notn:16647
+BM_DirectDeviceBinding_RunVerifier_mean               2720409 ns      2823913 ns           10
+BM_DirectDeviceBinding_RunVerifier_median             2631759 ns      2731701 ns           10
+BM_DirectDeviceBinding_RunVerifier_stddev              253351 ns       263363 ns           10
+BM_DirectDeviceBinding_RunVerifier_cv                    9.31 %          9.33 %            10
+[INFO][+  571.366 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.044 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+    8.476 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+   28.158 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.048 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  176.501 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  748.170 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.043 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  724.624 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.038 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  680.430 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.038 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  672.582 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.053 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  677.867 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  673.325 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  671.686 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.058 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  661.523 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.060 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  685.671 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+BM_CSchnorrFixedC128_RunProver_mean                   1692990 ns      1754672 ns           10
+BM_CSchnorrFixedC128_RunProver_median                 1666082 ns      1726776 ns           10
+BM_CSchnorrFixedC128_RunProver_stddev                   66480 ns        68911 ns           10
+BM_CSchnorrFixedC128_RunProver_cv                        3.93 %          3.93 %            10
+[INFO][+  707.710 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+    7.993 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+   16.389 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.056 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+   87.154 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.054 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  658.477 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.071 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  727.192 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.053 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  662.856 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.042 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  644.087 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  646.620 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.047 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  670.067 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.051 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  663.706 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.067 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  771.457 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.046 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+[INFO][+  742.470 ms] Compiled circuit: CSchnorr T = R + cQ fixed-128 circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 3807 in: 388 out:2 use:3025 ovh:782 t:6624 cse:197 notn:5829
+BM_CSchnorrFixedC128_RunVerifier_mean                  793083 ns       823525 ns           10
+BM_CSchnorrFixedC128_RunVerifier_median                771864 ns       801361 ns           10
+BM_CSchnorrFixedC128_RunVerifier_stddev                 51313 ns        53347 ns           10
+BM_CSchnorrFixedC128_RunVerifier_cv                      6.47 %          6.48 %            10
+[INFO][+  681.184 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.046 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+   13.914 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.046 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+   42.715 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.048 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  339.431 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.044 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  608.385 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.040 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  608.788 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.049 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  798.168 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.066 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  622.840 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.058 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  608.269 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.049 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  616.598 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.045 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  639.216 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.040 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  620.748 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.046 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  609.904 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.038 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+BM_P256ScalarMul256Fixed_RunProver_mean               3094131 ns      3209623 ns           10
+BM_P256ScalarMul256Fixed_RunProver_median             2965132 ns      3075694 ns           10
+BM_P256ScalarMul256Fixed_RunProver_stddev              305207 ns       316681 ns           10
+BM_P256ScalarMul256Fixed_RunProver_cv                    9.86 %          9.87 %            10
+[INFO][+  730.870 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.036 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+   29.119 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.016 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+   49.211 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.037 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  192.406 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.035 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  634.123 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.047 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  572.906 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.053 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  629.367 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.063 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  671.176 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.051 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  722.382 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.066 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  608.374 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.044 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  507.458 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.039 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  536.741 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.066 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+[INFO][+  507.752 ms] Compiled circuit: scalar multiplication 256-bit fixed-scalar circuit
+[INFO][+    0.074 ms]  depth: 5 wires: 7167 in: 770 out:381 use:5629 ovh:1538 t:12770 cse:382 notn:11993
+BM_P256ScalarMul256Fixed_RunVerifier_mean             1489200 ns      1546089 ns           10
+BM_P256ScalarMul256Fixed_RunVerifier_median           1487016 ns      1543839 ns           10
+BM_P256ScalarMul256Fixed_RunVerifier_stddev            185109 ns       192743 ns           10
+BM_P256ScalarMul256Fixed_RunVerifier_cv                 12.43 %         12.47 %            10
+[INFO][+  524.813 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+    9.820 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.041 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+   29.123 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.042 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  219.040 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.049 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  667.534 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.040 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  701.646 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.043 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  702.726 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.052 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  714.142 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.043 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  741.176 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.048 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  878.087 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  932.554 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.045 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  870.660 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.049 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  765.964 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.047 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+BM_P256ScalarMul128FixedAllOnes_RunProver_mean        2402409 ns      2491022 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunProver_median      2311560 ns      2396564 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunProver_stddev       280272 ns       290241 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunProver_cv            11.67 %         11.65 %            10
+[INFO][+  744.717 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.175 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+   11.629 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.030 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+   22.744 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.062 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  119.637 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.047 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  651.941 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.048 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  660.185 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.041 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  631.206 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.049 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  633.536 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.050 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  631.754 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.041 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  637.154 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.066 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  663.394 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.049 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  641.256 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.068 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+[INFO][+  655.609 ms] Compiled circuit: scalar multiplication 128-bit fixed-scalar all-ones circuit
+[INFO][+    0.065 ms]  depth: 6 wires: 5113 in: 386 out:2 use:3960 ovh:1153 t:9564 cse:382 notn:7774
+BM_P256ScalarMul128FixedAllOnes_RunVerifier_mean      1036157 ns      1074719 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunVerifier_median    1032742 ns      1071288 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunVerifier_stddev      26079 ns        27295 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunVerifier_cv           2.52 %          2.54 %            10

@@ -1,0 +1,12 @@
+BM_ECDSASumcheckProver/1
+BM_ECDSASumcheckProver/2
+BM_ECDSASumcheckProver/3
+BM_ECDSACommit/1
+BM_ECDSACommit/2
+BM_ECDSACommit/3
+BM_ECDSAZKProver/1
+BM_ECDSAZKProver/2
+BM_ECDSAZKProver/3
+BM_ECDSAZKVerifier/1
+BM_ECDSAZKVerifier/2
+BM_ECDSAZKVerifier/3

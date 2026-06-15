@@ -1,0 +1,18 @@
+=== Supplementary memory environment log ===
+Sat Jun 13 10:36:37 CEST 2026
+Linux surfeis 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+=== WSL-visible memory ===
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       546Mi        11Gi       3.5Mi       255Mi        11Gi
+Swap:          8.0Gi          0B       8.0Gi
+
+=== /proc/meminfo selected fields ===
+MemTotal:       12249824 kB
+MemAvailable:   11690660 kB
+SwapTotal:       8388608 kB
+
+=== Windows host physical memory ===
+
+=== Windows host physical memory corrected ===
+15.84 GB

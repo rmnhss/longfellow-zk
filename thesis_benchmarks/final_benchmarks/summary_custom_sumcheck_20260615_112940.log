@@ -1,0 +1,14 @@
+BM_P256ScalarMul256_RunProver_median                  4493908 ns      4662806 ns           10
+BM_P256ScalarMul256_RunVerifier_median                2666381 ns      2768810 ns           10
+BM_P256ScalarMul128_RunProver_median                  2306185 ns      2392014 ns           10
+BM_P256ScalarMul128_RunVerifier_median                1224320 ns      1269941 ns           10
+BM_P256ScalarMul128Fixed_RunProver_median             1714250 ns      1778070 ns           10
+BM_P256ScalarMul128Fixed_RunVerifier_median            771196 ns       800910 ns           10
+BM_DirectDeviceBinding_RunProver_median               4649225 ns      4822397 ns           10
+BM_DirectDeviceBinding_RunVerifier_median             2631759 ns      2731701 ns           10
+BM_CSchnorrFixedC128_RunProver_median                 1666082 ns      1726776 ns           10
+BM_CSchnorrFixedC128_RunVerifier_median                771864 ns       801361 ns           10
+BM_P256ScalarMul256Fixed_RunProver_median             2965132 ns      3075694 ns           10
+BM_P256ScalarMul256Fixed_RunVerifier_median           1487016 ns      1543839 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunProver_median      2311560 ns      2396564 ns           10
+BM_P256ScalarMul128FixedAllOnes_RunVerifier_median    1032742 ns      1071288 ns           10

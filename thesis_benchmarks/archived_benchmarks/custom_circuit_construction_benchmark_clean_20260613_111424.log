@@ -1,0 +1,37 @@
+2026-06-13T11:14:24+02:00
+Running ./clang-build-release/device_binding/p256_device_binding_test
+Run on (6 X 2419 MHz CPU s)
+CPU Caches:
+  L1 Data 48 KiB (x3)
+  L1 Instruction 32 KiB (x3)
+  L2 Unified 1280 KiB (x3)
+  L3 Unified 8192 KiB (x1)
+Load Average: 0.13, 1.85, 3.19
+***WARNING*** Library was built as DEBUG. Timings may be affected.
+---------------------------------------------------------------------------------------
+Benchmark                                             Time             CPU   Iterations
+---------------------------------------------------------------------------------------
+BM_P256ScalarMul256_BuildCircuit_mean              20.1 ms         21.1 ms           10
+BM_P256ScalarMul256_BuildCircuit_median            19.5 ms         20.4 ms           10
+BM_P256ScalarMul256_BuildCircuit_stddev            1.76 ms         1.85 ms           10
+BM_P256ScalarMul256_BuildCircuit_cv                8.76 %          8.76 %            10
+BM_P256ScalarMul128_BuildCircuit_mean              9.01 ms         9.32 ms           10
+BM_P256ScalarMul128_BuildCircuit_median            8.90 ms         9.16 ms           10
+BM_P256ScalarMul128_BuildCircuit_stddev           0.488 ms        0.525 ms           10
+BM_P256ScalarMul128_BuildCircuit_cv                5.42 %          5.63 %            10
+BM_P256ScalarMul256Fixed_BuildCircuit_mean         11.6 ms         12.1 ms           10
+BM_P256ScalarMul256Fixed_BuildCircuit_median       10.7 ms         11.1 ms           10
+BM_P256ScalarMul256Fixed_BuildCircuit_stddev       2.39 ms         2.53 ms           10
+BM_P256ScalarMul256Fixed_BuildCircuit_cv          20.64 %         20.95 %            10
+BM_P256ScalarMul128Fixed_BuildCircuit_mean         5.63 ms         5.91 ms           10
+BM_P256ScalarMul128Fixed_BuildCircuit_median       5.40 ms         5.66 ms           10
+BM_P256ScalarMul128Fixed_BuildCircuit_stddev      0.720 ms        0.755 ms           10
+BM_P256ScalarMul128Fixed_BuildCircuit_cv          12.78 %         12.78 %            10
+BM_DirectDeviceBinding_BuildCircuit_mean           18.6 ms         19.5 ms           10
+BM_DirectDeviceBinding_BuildCircuit_median         18.4 ms         19.3 ms           10
+BM_DirectDeviceBinding_BuildCircuit_stddev        0.939 ms        0.985 ms           10
+BM_DirectDeviceBinding_BuildCircuit_cv             5.05 %          5.05 %            10
+BM_CSchnorrFixedC128_BuildCircuit_mean             5.78 ms         6.06 ms           10
+BM_CSchnorrFixedC128_BuildCircuit_median           5.78 ms         6.05 ms           10
+BM_CSchnorrFixedC128_BuildCircuit_stddev          0.389 ms        0.407 ms           10
+BM_CSchnorrFixedC128_BuildCircuit_cv               6.72 %          6.72 %            10
